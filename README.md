@@ -43,22 +43,23 @@ This application provides an interactive GUI to simulate and visualize how an OS
 ## Tech Stack
 
 - **Language:** C++
-- **Graphics Library:** SFML 2.x
+- **Graphics Library:** SFML 2.6.1
 - **IDE:** VS Code
-- **Compiler:** G++ (via MSYS2/UCRT64)
+- **Compiler:** g++ (via MSYS2/UCRT64)
 
 ---
 
 ## In Order to Run
 
 ### Requirements
-- [SFML 2.x](https://www.sfml-dev.org/download.php) installed
-- G++ compiler (via MSYS2 recommended on Windows)
+- [SFML 2.6.1](https://www.sfml-dev.org/download.php) installed
+- g++ compiler (via MSYS2 recommended on Windows)
 
 ### Steps
 1. Clone the repository:
    ```bash
    git clone https://github.com/byteofhoney/OS_Algorithm_Visualizer.git
+   cd OS_Algorithm_Visualizer
    ```
 
 2. Build the project:
